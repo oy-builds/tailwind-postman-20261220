@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailwind Postman — dawn mail flight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720"></canvas>
+  <section id="brief" aria-label="Flight brief">
+    <p class="kicker">BRAMBLEWICK AIR MAIL · SORTIE No. 7 · FIRST LIGHT</p>
+    <h1>Tailwind Postman</h1>
+    <p class="lede">One red mail plane, three island villages, and a crosswind that
+    reads your parcels before the villagers do. Take off, thread the sky-rings,
+    drop the mail where the smoke rises, then bring her home to the strip.</p>
+    <ul class="controls">
+      <li><b>W/S or Up/Down</b> pitch</li>
+      <li><b>A/D or Left/Right</b> bank &amp; turn</li>
+      <li><b>Shift / Ctrl</b> throttle</li>
+      <li><b>Space</b> drop parcel</li>
+      <li><b>C</b> cockpit / chase</li>
+      <li><b>Mouse drag</b> steer · <b>wheel</b> throttle</li>
+      <li><b>P</b> pause · <b>R</b> restart · <b>M</b> mute</li>
+    </ul>
+    <button id="launch" type="button">Start engine — Enter</button>
+    <p class="fine">Watch the fuel gauge and the wind arrow. Thermals over the
+    sunlit fields will lift you for free; a stall will not ask permission.</p>
+  </section>
+  <section id="debrief" hidden aria-label="Sortie debrief">
+    <p class="kicker" id="debrief-kicker">SORTIE COMPLETE</p>
+    <h2 id="debrief-title">Mail delivered</h2>
+    <p id="debrief-body"></p>
+    <button id="again" type="button">Fly it again — R</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
